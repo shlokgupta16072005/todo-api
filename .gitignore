@@ -30,4 +30,8 @@ build/
 Thumbs.db
 
 # Editor folders
+<<<<<<< HEAD
 .vscode/
+=======
+.vscode/
+>>>>>>> f0c8c9321183c9c5c81d44d451bc675f1ec92bd3
